@@ -1,9 +1,9 @@
 {
-  "private": true,
-  "type": "module",
   "name": "website-from-github-wiki",
   "version": "0.0.0",
+  "private": true,
   "description": "Website generated from a GitHub wiki",
+  "type": "module",
   "engines": {
     "node": "24.x"
   },
@@ -14,7 +14,7 @@
     "start": "eleventy",
     "dev": "eleventy --serve",
     "test": "npm run lint",
-    "lint": "eslint lib/**/* && prettier --check lib/**/* .eleventy.js"
+    "lint": "xo"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.2.0",
@@ -36,30 +36,6 @@
     "unist-util-visit": "^5.1.0"
   },
   "devDependencies": {
-    "eslint": "^8.25.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-prettier": "^4.2.5",
-    "prettier": "^2.7.1"
-  },
-  "eslintConfig": {
-    "extends": [
-      "eslint:recommended",
-      "plugin:node/recommended",
-      "prettier"
-    ],
-    "plugins": [
-      "prettier"
-    ],
-    "rules": {
-      "prettier/prettier": "error",
-      "node/no-unsupported-features/es-syntax": "off"
-    },
-    "parserOptions": {
-      "ecmaVersion": 2022
-    },
-    "ignorePatterns": [
-      "!.eleventy.js"
-    ]
+    "xo": "^5.0.1"
   }
 }

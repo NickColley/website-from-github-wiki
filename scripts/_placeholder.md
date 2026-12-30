@@ -1,3 +1,5 @@
+<!-- eslint markdown/no-missing-label-refs: "off" -->
+
 ## Almost there...
 
 1. [Create your first page](https://github.com/{{ constants.GITHUB_REPOSITORY }}/wiki)

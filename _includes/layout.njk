@@ -66,7 +66,7 @@
                     </li>
                 </ul>
 			</div>
-			{% if not constants.DEPLOYED %}
+			{% if not constants.IS_DEPLOYED %}
 				<h2 class="margin-top-0">Development data</h2>
 				<h3>Constants</h3>
 				<pre><code>{{ constants | dump(2) }}</code></pre>
