@@ -11,10 +11,10 @@
     "wiki": "./scripts/get-wiki-files.sh",
     "prestart": "npm run wiki",
     "predev": "npm run wiki",
-    "start": "eleventy --config='.eleventy.config.cjs'",
-    "dev": "eleventy --config='.eleventy.config.cjs' --serve",
+    "start": "eleventy",
+    "dev": "eleventy --serve",
     "test": "npm run lint",
-    "lint": "eslint lib/**/*.cjs lib/**/*.js .eleventy.config.cjs && prettier --check lib/**/*.cjs lib/**/*.js .eleventy.config.cjs"
+    "lint": "eslint lib/**/* && prettier --check lib/**/* .eleventy.js"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.2.0",
@@ -59,7 +59,7 @@
       "ecmaVersion": 2022
     },
     "ignorePatterns": [
-      "!.eleventy.config.cjs"
+      "!.eleventy.js"
     ]
   }
 }
