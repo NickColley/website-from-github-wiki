@@ -1,12 +1,9 @@
-const {
-  EleventyHtmlBasePlugin,
-  EleventyRenderPlugin,
-} = require("@11ty/eleventy");
+import { EleventyHtmlBasePlugin, EleventyRenderPlugin } from "@11ty/eleventy";
 
-const DefaultFrontmatterPlugin = require("./lib/plugins/default-frontmatter.cjs");
-const EleventyUnifiedPlugin = require("eleventy-plugin-unified");
+import DefaultFrontmatterPlugin from "./lib/plugins/default-frontmatter.js";
+import EleventyUnifiedPlugin from "eleventy-plugin-unified";
 
-const {
+import {
   capitalise,
   deslug,
   fileExists,
@@ -15,12 +12,12 @@ const {
   gitLog,
   textLength,
   print,
-} = require("./lib/filters.cjs");
+} from "./lib/filters.js";
 
-const constants = require("./lib/constants.cjs");
+import * as constants from "./lib/constants.js";
 const { BASE_HREF, GITHUB_REPOSITORY, GITHUB_REPOSITORY_NAME } = constants;
 
-module.exports = function (eleventyConfig) {
+export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets");
 
   eleventyConfig.addPlugin(EleventyRenderPlugin);
@@ -90,4 +87,4 @@ module.exports = function (eleventyConfig) {
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
   };
-};
+}
