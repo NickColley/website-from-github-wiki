@@ -17,26 +17,26 @@
     "lint": "eslint lib/**/*.cjs lib/**/*.js .eleventy.config.cjs && prettier --check lib/**/*.cjs lib/**/*.js .eleventy.config.cjs"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.5",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-utils": "^2.0.7",
     "date-fns": "^4.1.0",
-    "deepmerge": "^4.2.2",
+    "deepmerge": "^4.3.1",
     "eleventy-plugin-unified": "^1.0.0",
-    "hast-util-from-html": "^1.0.0",
+    "hast-util-from-html": "^2.1.0",
     "rehype-format": "^4.0.1",
     "remark-breaks": "^4.0.0",
-    "remark-emoji": "^3.0.2",
+    "remark-emoji": "^5.0.2",
     "remark-footnotes": "^4.0.1",
     "remark-gfm": "^3.0.1",
     "remark-github": "^11.2.4",
     "remark-slug": "^7.0.1",
-    "remark-smartypants": "^2.0.0",
+    "remark-smartypants": "^3.1.0",
     "remark-wiki-link": "^2.0.1",
     "unist-util-visit": "^5.1.0"
   },
   "devDependencies": {
     "eslint": "^8.25.0",
-    "eslint-config-prettier": "^8.5.0",
+    "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^4.2.5",
     "prettier": "^2.7.1"
