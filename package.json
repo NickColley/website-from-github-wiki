@@ -21,7 +21,7 @@
     "@11ty/eleventy-utils": "^2.0.7",
     "date-fns": "^4.1.0",
     "deepmerge": "^4.3.1",
-    "eleventy-plugin-unified": "^1.0.0",
+    "eleventy-plugin-unified": "^2.0.0",
     "gray-matter": "^4.0.3",
     "hast-util-from-html": "^2.1.0",
     "rehype-format": "^4.0.1",
