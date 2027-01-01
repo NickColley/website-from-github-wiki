@@ -27,7 +27,7 @@
     "rehype-format": "^4.0.1",
     "remark-breaks": "^4.0.0",
     "remark-emoji": "^5.0.2",
-    "remark-footnotes": "^4.0.1",
+    "remark-footnotes": "^5.0.0",
     "remark-gfm": "^3.0.1",
     "remark-github": "^12.0.0",
     "remark-slug": "^7.0.1",
